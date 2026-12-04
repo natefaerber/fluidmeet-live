@@ -1,0 +1,17 @@
+{
+  "name": "fluidmeet-live",
+  "version": "1.1.0",
+  "description": "Autonomous live meeting copilot for FluidVoice (FluidMeet) via the local HTTP API.",
+  "author": {
+    "name": "Nate Faerber"
+  },
+  "repository": "https://github.com/natefaerber/fluidmeet-live",
+  "keywords": [
+    "fluidvoice",
+    "fluidmeet",
+    "meetings",
+    "transcript",
+    "notes"
+  ],
+  "skills": "./skills/"
+}
