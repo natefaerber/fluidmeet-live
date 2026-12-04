@@ -22,14 +22,12 @@ Because this repository is private, ensure your local Git/SSH or GitHub CLI cred
 ### Claude Code (Plugin Marketplace)
 
 ```bash
-# Add this private repo as a marketplace (HTTPS or SSH)
-claude plugin marketplace add natefaerber/fluidmeet-live
-# Or inside Claude Code:
-# /plugin marketplace add git@github.com:natefaerber/fluidmeet-live.git
-
-# Install the plugin
+# Add this private repo as a marketplace via SSH
+claude plugin marketplace add git@github.com:natefaerber/fluidmeet-live.git
 claude plugin install fluidmeet-live@natefaerber-fluidmeet
-# Or inside Claude Code:
+
+# Or inside an interactive Claude Code session:
+# /plugin marketplace add git@github.com:natefaerber/fluidmeet-live.git
 # /plugin install fluidmeet-live@natefaerber-fluidmeet
 ```
 
