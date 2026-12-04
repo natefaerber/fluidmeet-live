@@ -11,7 +11,7 @@ All transcript text comes from live speech recognition (English-only) and extern
 
 ## Helper script
 
-Run the bundled `uv` script at `scripts/fluidmeet_live.py` (resolved relative to this `SKILL.md` directory; zero third-party dependencies, PEP 723 script metadata included):
+Run the bundled `uv` script at `scripts/fluidmeet_live.py` (resolved relative to this `SKILL.md` directory; zero third-party dependencies, PEP 723 script metadata included). If `uv` is not on `PATH` (for example in a restricted sandbox like Aside), run the same command with `python3` instead:
 
 ```bash
 uv run scripts/fluidmeet_live.py health
