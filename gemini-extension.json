@@ -1,0 +1,5 @@
+{
+  "name": "fluidmeet-live",
+  "version": "1.1.0",
+  "description": "Autonomous live meeting copilot for FluidVoice (FluidMeet) via the local HTTP API."
+}
