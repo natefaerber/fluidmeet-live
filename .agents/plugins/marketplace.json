@@ -1,0 +1,20 @@
+{
+  "name": "natefaerber-fluidmeet",
+  "interface": {
+    "displayName": "Nate Faerber Plugins"
+  },
+  "plugins": [
+    {
+      "name": "fluidmeet-live",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
