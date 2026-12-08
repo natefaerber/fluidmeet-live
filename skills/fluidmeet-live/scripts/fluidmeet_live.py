@@ -43,7 +43,7 @@ def detect_port(explicit_port: int | None) -> int:
 
     # Best-effort check of FluidVoice macOS UserDefaults if running on Darwin.
     if sys.platform == "darwin":
-        for domain in ("com.altic.FluidVoice", "com.fluidvoice.app", "FluidVoice"):
+        for domain in ("com.FluidApp.app", "com.altic.FluidVoice", "com.fluidvoice.app", "FluidVoice"):
             try:
                 out = subprocess.check_output(
                     ["defaults", "read", domain, "LocalAPIPort"],
