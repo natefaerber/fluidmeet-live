@@ -102,7 +102,7 @@ Lists saved meetings. Optional `?limit=N` (default `100`, max `1000`).
 Fetches a saved meeting's finalized transcript.
 
 - Required query: `id=<meeting-uuid>`
-- Optional query: `format=json|text|markdown` (default `json`; `markdown` requires builds including PR #1334 or newer, and `uv run scripts/fluidmeet_live.py` automatically falls back to `text` on `400`).
+- Optional query: `format=json|text|markdown` (default `json`; `markdown` needs a recent FluidVoice build; the helper script falls back to `text` on `400`).
 
 ## Other Local API Routes (FYI)
 

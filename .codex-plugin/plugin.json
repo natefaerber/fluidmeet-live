@@ -1,7 +1,7 @@
 {
   "name": "fluidmeet-live",
-  "version": "1.1.0",
-  "description": "Autonomous live meeting copilot for FluidVoice (FluidMeet) via the local HTTP API.",
+  "version": "1.2.0",
+  "description": "Live meeting copilot for FluidVoice (FluidMeet) via the local HTTP API.",
   "author": {
     "name": "Nate Faerber"
   },
@@ -17,6 +17,6 @@
   "interface": {
     "displayName": "FluidMeet Live",
     "shortDescription": "Live meeting notes, context, and Q&A from FluidVoice",
-    "longDescription": "Autonomous live meeting copilot that polls FluidVoice (FluidMeet) live captions, maintains timestamped notes and action items, answers mid-call questions, and reconciles against the finalized transcript when the call ends."
+    "longDescription": "Live meeting copilot that polls FluidVoice (FluidMeet) live captions, maintains timestamped notes and action items, answers mid-call questions, and reconciles against the finalized transcript when the call ends."
   }
 }

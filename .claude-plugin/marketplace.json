@@ -1,6 +1,6 @@
 {
   "name": "natefaerber-fluidmeet",
-  "description": "Private plugin marketplace for the FluidMeet live meeting copilot skill.",
+  "description": "Plugin marketplace for the FluidMeet live meeting copilot skill.",
   "owner": {
     "name": "Nate Faerber"
   },
@@ -8,8 +8,8 @@
     {
       "name": "fluidmeet-live",
       "source": "./",
-      "description": "Autonomous live meeting copilot for FluidVoice (FluidMeet) via the local HTTP API.",
-      "version": "1.1.0",
+      "description": "Live meeting copilot for FluidVoice (FluidMeet) via the local HTTP API.",
+      "version": "1.2.0",
       "author": {
         "name": "Nate Faerber"
       },
