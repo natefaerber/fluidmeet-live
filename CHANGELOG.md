@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+- `uv` is the one documented way to run the script and the tests; the `python3` fallback is gone. In a sandbox, call `uv` by its full path and point `UV_CACHE_DIR` at a writable directory. The test command pins Python 3.10+.
+
 ## 1.2.0
 
 ### Fixed
