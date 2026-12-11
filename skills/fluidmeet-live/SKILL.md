@@ -11,7 +11,7 @@ All transcript text comes from live speech recognition (English only) and from o
 
 ## Helper script
 
-The bundled script is `scripts/fluidmeet_live.py`, next to this `SKILL.md`. It has no third-party dependencies (PEP 723 metadata included). Resolve its **absolute path** from this file's directory before the first call: your working directory is usually not the skill folder. Below, `FM` stands for `uv run <absolute path>/scripts/fluidmeet_live.py`. If `uv` is not on `PATH` (some sandboxes), call it by its full path: try `/opt/homebrew/bin/uv` and `~/.local/bin/uv`, or ask the user for the output of `command -v uv`.
+The bundled script is `scripts/fluidmeet_live.py`, next to this `SKILL.md`. It has no third-party dependencies (PEP 723 metadata included). Resolve its **absolute path** from this file's directory before the first call: your working directory is usually not the skill folder. Below, `FM` stands for `uv run <absolute path>/scripts/fluidmeet_live.py`. If `uv` is not on `PATH` (some sandboxes), call it by its full path: try `~/.local/bin/uv`, `/opt/homebrew/bin/uv`, `~/.cargo/bin/uv` and `~/.local/share/mise/shims/uv`, and if none exists ask the user for the output of `command -v uv`. If uv fails with `Failed to initialize cache`, prefix the command with `UV_CACHE_DIR="$TMPDIR/uv-cache"`.
 
 ```bash
 FM health

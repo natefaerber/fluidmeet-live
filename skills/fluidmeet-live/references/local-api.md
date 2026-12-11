@@ -6,7 +6,7 @@ FluidVoice (macOS v1.6.13+) exposes a loopback-only HTTP server for local tools 
 
 - **Base URL:** `http://127.0.0.1:47733` (default port `47733`).
 - **Enabling:** Disabled by default (`LocalAPIEnabled = false`). Enable Local API in FluidVoice Settings.
-- **Custom port:** Stored in macOS UserDefaults (`LocalAPIPort`). `uv run scripts/fluidmeet_live.py` checks `FLUIDVOICE_API_PORT` first, then macOS `defaults read` for FluidVoice's `LocalAPIPort`, then falls back to `47733`.
+- **Custom port:** Stored in macOS UserDefaults (`LocalAPIPort`). The script checks `FLUIDVOICE_API_PORT` first, then macOS `defaults read` for FluidVoice's `LocalAPIPort`, then falls back to `47733`.
 - **DNS-rebinding guard (v1.6.13+):**
   - `Host` must be `127.0.0.1:<port>`, `localhost:<port>`, or `[::1]:<port>`.
   - Requests with an `Origin` header (browser fetches) are rejected with `403`.

@@ -3,7 +3,7 @@
 ## Unreleased
 
 ### Changed
-- `uv` is the one documented way to run the script and the tests; the `python3` fallback is gone. In a sandbox without `uv` on `PATH`, call `uv` by its full path.
+- `uv` is the one documented way to run the script and the tests; the `python3` fallback is gone. In a sandbox, call `uv` by its full path and point `UV_CACHE_DIR` at a writable directory. The test command pins Python 3.10+.
 
 ## 1.2.0
 
@@ -26,7 +26,7 @@
 - The skill looks things up on its own only for questions you ask; questions from others on the call are offered, not run, and workspace contents never go into web searches.
 - The skill resolves the script's absolute path and follows the call with a background `watch --duration 0` where it can.
 - The README now covers public HTTPS install, privacy and troubleshooting.
-- Added tests (`uv run python -m unittest discover -s tests`).
+- Added tests (`python3 -m unittest discover -s tests`).
 - Added an MIT LICENSE.
 
 ## 1.1.0

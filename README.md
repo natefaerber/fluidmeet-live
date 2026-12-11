@@ -79,7 +79,8 @@ Activate `fluidmeet-live` at the start of a meeting; no extra setup prompt is ne
 | Symptom | Fix |
 |---|---|
 | `Cannot reach FluidVoice Local API` | Open FluidVoice, enable **Settings -> Local API**, check the port. A non-default port: set `FLUIDVOICE_API_PORT` or pass `--port`. |
-| `uv: command not found` in a sandbox | The sandbox has a shorter `PATH`. Call `uv` by its full path (run `command -v uv` in your own terminal, often `/opt/homebrew/bin/uv` or `~/.local/bin/uv`). |
+| `uv: command not found` in a sandbox | The sandbox has a shorter `PATH`. Call `uv` by its full path: run `command -v uv` in your own terminal (common places: `~/.local/bin/uv`, `/opt/homebrew/bin/uv`, `~/.cargo/bin/uv`, `~/.local/share/mise/shims/uv`). |
+| `Failed to initialize cache at ~/.cache/uv` in a sandbox | The sandbox can't write uv's cache. Prefix the command with `UV_CACHE_DIR="$TMPDIR/uv-cache"`. |
 | Old meeting reported as `ENDED` | Attach with `poll --reset` (the skill does this); it ignores a cursor left from an earlier meeting. |
 | `transcript` returns 404 right after a call | FluidMeet is still saving it. Use `--wait 30`, or list `meetings --limit 5` and fetch the matching ID. |
 | Captions show `availability=degraded` | FluidVoice's speech recognition is struggling; the reason is printed. Notes continue from what arrives. |
@@ -89,7 +90,7 @@ Command details, endpoints and status codes: [`skills/fluidmeet-live/references/
 ## Development
 
 ```bash
-uv run python -m unittest discover -s tests -v
+uv run --python '>=3.10' python -m unittest discover -s tests -v
 ```
 
 The tests run the script against a fake FluidVoice API on a random loopback port; no FluidVoice install is needed. See [CHANGELOG.md](CHANGELOG.md) for changes.
