@@ -6,7 +6,7 @@
 """Zero-dependency uv client for FluidVoice's Local API live meeting transcripts.
 
 Works with FluidVoice v1.6.13+ on macOS (default http://127.0.0.1:47733).
-Uses only Python 3 standard library modules and never sends an Origin header.
+Uses only standard library modules and never sends an Origin header.
 """
 
 from __future__ import annotations

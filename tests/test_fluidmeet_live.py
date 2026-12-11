@@ -3,7 +3,7 @@
 Standard library only. Each test runs the script as a subprocess against a fake
 FluidVoice Local API on a random loopback port.
 
-    python3 -m unittest discover -s tests -v
+    uv run python -m unittest discover -s tests -v
 """
 
 from __future__ import annotations

@@ -14,7 +14,7 @@ It reads live captions from FluidVoice's local HTTP API (`http://127.0.0.1:47733
 ## Prerequisites
 
 1. **FluidVoice v1.6.13+** on macOS with **Settings -> Local API** enabled (default port `47733`).
-2. **`uv`** (`brew install uv`), or Python 3.10+ as `python3`. The script has no third-party dependencies.
+2. **[`uv`](https://docs.astral.sh/uv/)** (`brew install uv`). It runs the script and fetches a suitable Python (3.10+) if needed; the script has no third-party dependencies.
 3. An agent that runs **on the same Mac**: the Local API listens only on `127.0.0.1` and blocks browser and remote access.
 
 ## Installation
@@ -79,7 +79,7 @@ Activate `fluidmeet-live` at the start of a meeting; no extra setup prompt is ne
 | Symptom | Fix |
 |---|---|
 | `Cannot reach FluidVoice Local API` | Open FluidVoice, enable **Settings -> Local API**, check the port. A non-default port: set `FLUIDVOICE_API_PORT` or pass `--port`. |
-| `uv: command not found` in a sandbox | Run the same command with `python3` instead of `uv run`. |
+| `uv: command not found` in a sandbox | The sandbox has a shorter `PATH`. Call `uv` by its full path (run `command -v uv` in your own terminal, often `/opt/homebrew/bin/uv` or `~/.local/bin/uv`). |
 | Old meeting reported as `ENDED` | Attach with `poll --reset` (the skill does this); it ignores a cursor left from an earlier meeting. |
 | `transcript` returns 404 right after a call | FluidMeet is still saving it. Use `--wait 30`, or list `meetings --limit 5` and fetch the matching ID. |
 | Captions show `availability=degraded` | FluidVoice's speech recognition is struggling; the reason is printed. Notes continue from what arrives. |
@@ -89,7 +89,7 @@ Command details, endpoints and status codes: [`skills/fluidmeet-live/references/
 ## Development
 
 ```bash
-python3 -m unittest discover -s tests -v
+uv run python -m unittest discover -s tests -v
 ```
 
 The tests run the script against a fake FluidVoice API on a random loopback port; no FluidVoice install is needed. See [CHANGELOG.md](CHANGELOG.md) for changes.
